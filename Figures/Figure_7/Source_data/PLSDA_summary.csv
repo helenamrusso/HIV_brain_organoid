@@ -1,0 +1,4 @@
+model,version,n_class0,n_class1,components,R2Y,Q2,CV_accuracy,permutation_p,n_permutations,n_VIP_gt1
+"HIV vs MOCK, 30 dpi (paired)",multilevel,9,9,3,0.9993656430073388,0.3956139174752564,0.8888888888888888,0.0546875,512,206
+"HIV vs MOCK, 60 dpi (paired)",multilevel,9,9,3,0.9994837306589479,0.4123260939765081,0.8888888888888888,0.02734375,512,196
+MOCK 30 vs 60 dpi (aging control),standard,9,9,1,0.7482968015924426,-0.12417860716344298,0.5,0.36163836163836166,1000,208

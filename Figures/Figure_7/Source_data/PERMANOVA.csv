@@ -1,0 +1,8 @@
+model,term,permutations,F,R2,p,n_perm
+all samples ~ Infection + Timepoint,Infection,within sets,1.343802889669852,0.03772062222265854,0.0034,9999
+all samples ~ Infection + Timepoint,Timepoint,whole sets,1.2813488307235066,0.035967533297268955,0.3104,9999
+30 dpi ~ Set + Infection (paired),Infection,exact within pairs,1.3094788424780353,0.06505592494207019,0.078125,512
+30 dpi ~ Infection (unpaired),Infection,free,1.1133230605356015,0.0650559249420701,0.218,999
+60 dpi ~ Set + Infection (paired),Infection,exact within pairs,1.3526411949060948,0.06132110645198074,0.0234375,512
+60 dpi ~ Infection (unpaired),Infection,free,1.0452325177177286,0.06132110645198051,0.373,999
+MOCK only ~ Timepoint (aging control),Timepoint,free,1.0196342483134186,0.059909292610942,0.404,9999

@@ -1,0 +1,41 @@
+PC,rank,row ID,loading,row m/z,row retention time,library_name,annotation
+PC1,1,730,0.12594486300344707,425.1383692390694,4.099552,,
+PC1,2,1941,-0.1165637928746865,492.4782493691109,9.954382,,
+PC1,3,317,-0.11447408130421394,240.0693567621026,2.1695085,,
+PC1,4,2009,-0.11268633187011848,546.5252056635856,10.862365,,
+PC1,5,244,-0.11074847727665492,312.1307706690168,1.1847582,,
+PC1,6,249,-0.10244553823662048,246.12750821133625,1.2182019,,
+PC1,7,450,0.10231680503146644,988.3143171376626,2.7758787,,
+PC1,8,521,-0.10180449342141773,423.2068218460445,3.0700743,,
+PC1,9,1945,-0.10179629108512009,536.5043188702098,10.042768,,
+PC1,10,1900,-0.10113874250945092,461.3632469678905,9.218242,,
+PC1,11,556,-0.10076099098290846,355.0641229641135,3.2582974,,
+PC1,12,614,-0.0973466135200954,243.08809505014565,3.504539,,
+PC1,13,1992,-0.09445099210519423,587.4653880553524,10.610113,,
+PC1,14,389,-0.09012743872334639,381.1233623472114,2.5908766,,
+PC1,15,769,0.08506741735310674,357.0885954168687,4.233572,,
+PC1,16,373,0.08443949242521451,181.1055343017629,2.534157,,
+PC1,17,275,-0.08314959621374347,146.06026670840993,1.7265933,,
+PC1,18,1940,0.08282207147404923,532.4706760876027,9.953185,,
+PC1,19,1056,-0.08248647060609023,284.2953358887743,5.847001,,
+PC1,20,208,0.0824800677617888,188.06847019843585,0.9074876,,
+PC2,1,1661,0.16114333312707307,732.5543637111099,8.1953745,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,2,1627,0.15432040754963863,758.5698467277708,8.214592,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,3,1509,0.14985597564934736,732.5542777672468,7.9085336,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,4,1578,0.14401180987059153,732.554383102514,8.042496,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,5,1705,0.14021289046880686,732.5545082078489,8.392003,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,6,1837,0.13448889246739268,732.554403990128,8.740755,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,7,872,-0.12762601006748547,172.1698620737928,4.8598256,,
+PC2,8,1793,0.1239929854671248,758.5699458710848,8.658834,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,9,1612,0.1207560952050683,754.5355285234033,8.165384,,
+PC2,10,1497,0.12041432101943278,706.5386068120862,7.8184586,"Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+","Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+"
+PC2,11,1881,-0.11640967052950095,678.5080613205822,8.997183,"Spectral Match to 1,2-Ditetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+","Spectral Match to 1,2-Ditetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+"
+PC2,12,1433,0.11259081043917113,731.5429283510659,7.636562,,
+PC2,13,1781,0.11019888042157897,732.5545120830669,8.586633,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-(9Z-Octadecenoyl)-2-tetradecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,14,1489,0.10359287332202019,754.5355297686675,7.7929473,,
+PC2,15,1469,0.10336332735859398,730.5389841328263,7.7631407,"Spectral Match to 1,2-Dipalmitoleoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+","Spectral Match to 1,2-Dipalmitoleoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+"
+PC2,16,191,-0.10274632116891616,160.075987950838,0.8336964,3-(furan-2-yl)aniline [M+H]+,3-(furan-2-yl)aniline [M+H]+
+PC2,17,1459,0.09847800348113298,706.5382134063908,7.7155356,"Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+","Spectral Match to 1,2-Dipentadecanoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+"
+PC2,18,1728,0.09425214357813017,733.5581234256028,8.436936,,
+PC2,19,1713,0.09307302959312547,758.5700608166658,8.379813,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+,Spectral Match to 1-Hexadecanoyl-2-octadecadienoyl-sn-glycero-3-phosphocholine from NIST14 [M+H]+
+PC2,20,487,-0.09195037821528228,170.1178229001824,2.9116778,,

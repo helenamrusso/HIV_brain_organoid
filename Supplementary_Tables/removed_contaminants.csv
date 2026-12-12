@@ -1,0 +1,17 @@
+row ID,row m/z,row retention time,library_name,annotation
+383,135.11702025324553,2.5758288,Adamantylidene [M+H]+,Adamantylidene [M+H]+
+387,152.14364543227074,2.5781891,amantadine [M+H]+,amantadine [M+H]+
+686,149.02358660876817,3.8020792,Spectral Match to Phthalic anhydride from NIST14 [M+H]+,Spectral Match to Phthalic anhydride from NIST14 [M+H]+
+870,163.03928138283908,4.842261,"Massbank:LU019402 4-Methylphthalic anhydride|5-methyl-2-benzofuran-1,3-dione [M+H]+","Massbank:LU019402 4-Methylphthalic anhydride|5-methyl-2-benzofuran-1,3-dione [M+H]+"
+891,343.2961479301117,4.9690766,Massbank: Lauramidopropyl betaine|3-(Dodecanoylamino)propyl(carboxymethyl)dimethylammonium|carboxymethyl-[3-(dodecanoylamino)propyl]-dimethylazanium [M]+,Massbank: Lauramidopropyl betaine|3-(Dodecanoylamino)propyl(carboxymethyl)dimethylammonium|carboxymethyl-[3-(dodecanoylamino)propyl]-dimethylazanium [M]+
+944,223.09688572169063,5.285374,MoNA:933119 Diethyl phthalate (NF) [M+H]+,MoNA:933119 Diethyl phthalate (NF) [M+H]+
+946,177.05495526264997,5.2870455,Spectral Match to Diethyl phthalate from NIST14 [M+H-C2H6O]+,Spectral Match to Diethyl phthalate from NIST14 [M+H-C2H6O]+
+947,149.02358392590762,5.290588,Spectral Match to Phthalic anhydride from NIST14 [M+H]+,Spectral Match to Phthalic anhydride from NIST14 [M+H]+
+1066,270.3159343943726,5.9071274,Spectral Match to 1-Octadecanamine from NIST14 [M+H]+,Spectral Match to 1-Octadecanamine from NIST14 [M+H]+
+1100,304.30033799575034,6.0886497,Spectral Match to Benzyldodecyldimethylammonium from NIST14 [M]+,Spectral Match to Benzyldodecyldimethylammonium from NIST14 [M]+
+1149,298.34729127769407,6.4367843,Dymanthine [M+H]+,Dymanthine [M+H]+
+1156,332.3316643514475,6.463977,Spectral Match to Benzyltetradecyldimethylammonium from NIST14 [M]+,Spectral Match to Benzyltetradecyldimethylammonium from NIST14 [M]+
+1193,332.3316931217236,6.6428313,Spectral Match to Benzyltetradecyldimethylammonium from NIST14 [Cat]+,Spectral Match to Benzyltetradecyldimethylammonium from NIST14 [Cat]+
+1210,270.31593605028934,6.79844,Spectral Match to 1-Octadecanamine from NIST14 [M+H]+,Spectral Match to 1-Octadecanamine from NIST14 [M+H]+
+1375,526.43199569076,7.4264426,CDCA_amantadine [M+H]+,CDCA_amantadine [M+H]+
+2012,610.1847078158165,10.933353,Contaminants septum vial Thermo C4000-53 and C4000-54 serie [M+H]+,Contaminants septum vial Thermo C4000-53 and C4000-54 serie [M+H]+
